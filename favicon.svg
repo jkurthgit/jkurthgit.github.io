@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Git-branch mark in the site's primary color (light theme). -->
+  <rect width="32" height="32" rx="7" fill="#0b6677"/>
+  <g fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round">
+    <path d="M11 10.5v11"/>
+    <path d="M21 12.5v1.5c0 4.5-10 3-10 7.5"/>
+  </g>
+  <g fill="#0b6677" stroke="#fff" stroke-width="2.6">
+    <circle cx="11" cy="8" r="2.8"/>
+    <circle cx="11" cy="24" r="2.8"/>
+    <circle cx="21" cy="10" r="2.8"/>
+  </g>
+</svg>
